@@ -14,7 +14,7 @@ msgstr ""
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #: indicator.js:41
@@ -23,4 +23,40 @@ msgstr ""
 
 #: indicator.js:45
 msgid "Reload Configuration"
+msgstr ""
+
+#: prefs.js
+msgid "Theme"
+msgstr ""
+
+#: prefs.js
+msgid "WeTypeX · Follow System"
+msgstr ""
+
+#: prefs.js
+msgid "WeTypeX · Light"
+msgstr ""
+
+#: prefs.js
+msgid "WeTypeX · Dark"
+msgstr ""
+
+#: prefs.js
+msgid "GNOME Theme"
+msgstr ""
+
+#: prefs.js
+msgid "Custom Fcitx Theme"
+msgstr ""
+
+#: prefs.js
+msgid "Theme directory (containing theme.conf)"
+msgstr ""
+
+#: prefs.js
+msgid "Vertical List"
+msgstr ""
+
+#: prefs.js
+msgid "Font"
 msgstr ""

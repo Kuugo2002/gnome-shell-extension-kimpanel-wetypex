@@ -55,7 +55,7 @@ export class InputPanel extends GObject.Object {
             text : ''
         });
         this.preeditText = createLabel({
-            style_class : 'kimpanel-label',
+            style_class : 'kimpanel-label kimpanel-preedit',
             style : this.text_style,
             text : ''
         });
@@ -112,12 +112,18 @@ export class InputPanel extends GObject.Object {
         // if number is not enough, create new
         if (len > labelLen) {
             for (let i = 0; i < len - labelLen; i++) {
-                let item = createLabel({
+                let item = new St.BoxLayout({
                     style_class : 'popup-menu-item kimpanel-label',
                     style : this.text_style,
-                    text : '',
                     reactive : true
                 });
+                item.numberLabel = createLabel({
+                    style_class: 'kimpanel-candidate-number',
+                    y_align: Clutter.ActorAlign.CENTER,
+                });
+                item.textLabel = createLabel({});
+                item.add_child(item.numberLabel);
+                item.add_child(item.textLabel);
                 item.add_style_class_name('kimpanel-candidate-item');
                 item.candidate_index = 0;
                 item.ignore_focus = true;
@@ -152,12 +158,14 @@ export class InputPanel extends GObject.Object {
         // update label and text
         let lookupTable = this.lookupTableLayout.get_children();
         for (let i = 0; i < lookupTable.length; i++) {
-            if (label[i].length == 0)
+            if ((label[i] ?? '').length == 0)
                 lookupTable[i].ignore_focus = true;
             else
                 lookupTable[i].ignore_focus = false;
             lookupTable[i].candidate_index = i;
-            lookupTable[i].text = label[i] + table[i];
+            lookupTable[i].numberLabel.text = label[i] ?? '';
+            lookupTable[i].textLabel.text = table[i];
+            lookupTable[i].remove_style_pseudo_class('hover');
         }
     }
     setLookupTableCursor(cursor) {

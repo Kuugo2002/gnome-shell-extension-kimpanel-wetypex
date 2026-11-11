@@ -9,6 +9,7 @@ import {InputPanel} from './panel.js';
 import {KimIndicator} from './indicator.js';
 import {KimMenu} from './menu.js';
 import * as Lib from './lib.js';
+import {PanelTheme} from './theme.js';
 
 const KimpanelIface = '<node> \
 <interface name="org.kde.impanel"> \
@@ -352,6 +353,7 @@ export default class KimpanelExtension extends Extension {
 
     enable() {
         if (!this.kimpanel) {
+            this._theme = new PanelTheme(this.getSettings(), this.path);
             this.kimpanel = new Kimpanel(this.getSettings());
         }
     }
@@ -360,6 +362,8 @@ export default class KimpanelExtension extends Extension {
         if (this.kimpanel) {
             this.kimpanel.destroy();
             this.kimpanel = null;
+            this._theme.destroy();
+            this._theme = null;
         }
     }
 }

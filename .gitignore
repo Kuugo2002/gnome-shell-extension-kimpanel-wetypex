@@ -2,3 +2,12 @@
 *.swp
 *.kdev4
 build/
+build-*/
+__pycache__/
+*.py[cod]
+.cache/
+/metadata.json
+/kimpanel@kde.org.zip
+/schemas/gschemas.compiled
+/po/*.gmo
+/po/*.mo

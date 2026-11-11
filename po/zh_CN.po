@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2023-08-26 20:24+0000\n"
+"POT-Creation-Date: 2026-11-01 20:24+0000\n"
 "PO-Revision-Date: 2021-03-17 03:56+0000\n"
 "Last-Translator: csslayer <wengxt@gmail.com>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/fcitx/teams/12005/"
@@ -22,10 +22,46 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+#: indicator.js:41
+msgid "Settings"
+msgstr "设置"
+
 #: indicator.js:45
 msgid "Reload Configuration"
 msgstr "重新加载配置"
 
-#: indicator.js:41
-msgid "Settings"
-msgstr "设置"
+#: prefs.js
+msgid "Theme"
+msgstr "皮肤"
+
+#: prefs.js
+msgid "WeTypeX · Follow System"
+msgstr "WeTypeX · 跟随系统"
+
+#: prefs.js
+msgid "WeTypeX · Light"
+msgstr "WeTypeX · 浅色"
+
+#: prefs.js
+msgid "WeTypeX · Dark"
+msgstr "WeTypeX · 深色"
+
+#: prefs.js
+msgid "GNOME Theme"
+msgstr "GNOME 原生样式"
+
+#: prefs.js
+msgid "Custom Fcitx Theme"
+msgstr "自定义 Fcitx 皮肤"
+
+#: prefs.js
+msgid "Theme directory (containing theme.conf)"
+msgstr "皮肤目录（包含 theme.conf）"
+
+#: prefs.js
+msgid "Vertical List"
+msgstr "纵向候选列表"
+
+#: prefs.js
+msgid "Font"
+msgstr "字体"

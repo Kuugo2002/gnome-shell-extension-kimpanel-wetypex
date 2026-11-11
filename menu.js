@@ -15,6 +15,7 @@ export class KimMenu extends PopupMenu.PopupMenu {
             kimpanel : null
         });
         super(params.sourceActor, params.arrowAlignment, params.arrowSide);
+        this.actor.add_style_class_name('kimpanel-themed-menu');
         this._openStateChangedId = this.connect(
             'open-state-changed', this._onOpenStateChanged.bind(this));
         this._kimKeyPressId = this.actor.connect(

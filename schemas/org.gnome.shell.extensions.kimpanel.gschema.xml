@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <schemalist>
   <schema path="/org/gnome/shell/extensions/kimpanel/" id="org.gnome.shell.extensions.kimpanel">
+    <key type="s" name="theme">
+        <choices>
+            <choice value="system"/>
+            <choice value="light"/>
+            <choice value="dark"/>
+            <choice value="native"/>
+            <choice value="custom"/>
+        </choices>
+        <default>'system'</default>
+        <summary>Candidate panel theme</summary>
+        <description>Use WeTypeX with the system color scheme, a light or dark theme, the GNOME theme, or a custom Fcitx theme directory.</description>
+    </key>
+    <key type="s" name="theme-directory">
+        <default>''</default>
+        <summary>Custom Fcitx theme directory</summary>
+        <description>Absolute path to a directory containing theme.conf and its images.</description>
+    </key>
     <key type="b" name="vertical">
         <default>false</default>
         <summary>vertical candidate text</summary>

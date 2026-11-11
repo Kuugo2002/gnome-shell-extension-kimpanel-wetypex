@@ -31,6 +31,8 @@ set(extension_FILES
     menu.js
     lib.js
     prefs.js
+    theme.js
+    theme-format.js
     ${CMAKE_CURRENT_BINARY_DIR}/metadata.json
     stylesheet.css
 )
@@ -41,9 +43,11 @@ set(schema_FILES
 
 install(FILES ${extension_FILES} DESTINATION ${extensiondir})
 install(FILES ${schema_FILES} DESTINATION ${extensiondir}/schemas)
+install(DIRECTORY themes DESTINATION ${extensiondir})
+file(GLOB_RECURSE theme_FILES "${CMAKE_CURRENT_SOURCE_DIR}/themes/*")
 
 add_custom_command(OUTPUT "${uuid}.zip"
-    DEPENDS ${extension_FILES} ${schema_FILES}
+    DEPENDS ${extension_FILES} ${schema_FILES} ${theme_FILES}
     COMMAND ${CMAKE_COMMAND} -E remove_directory "${CMAKE_CURRENT_BINARY_DIR}/_build"
     COMMAND ${CMAKE_COMMAND} -E make_directory "${CMAKE_CURRENT_BINARY_DIR}/_build"
     COMMAND ${CMAKE_MAKE_PROGRAM} install DESTDIR="${CMAKE_CURRENT_BINARY_DIR}/_build"
