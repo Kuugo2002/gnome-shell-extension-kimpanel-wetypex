@@ -1,10 +1,10 @@
 {
-"extension-id": "kimpanel",
+"extension-id": "kimpanel-wetypex",
 "shell-version": ["51"],
-"uuid": "kimpanel@kde.org",
-"name": "Input Method Panel",
-"description": "Input Method Panel using KDE's kimpanel protocol for Gnome-Shell", 
-"url": "https://github.com/wengxt/gnome-shell-extension-kimpanel",
+"uuid": "@uuid@",
+"name": "WeTypeX Input Method Panel",
+"description": "Input method panel for GNOME Shell with WeTypeX themes and KDE Kimpanel protocol support",
+"url": "https://github.com/Kuugo2002/gnome-shell-extension-kimpanel-wetypex",
 "locale": "@localedir@",
 "gettext-domain": "gnome-shell-extensions-kimpanel",
 "settings-schema": "org.gnome.shell.extensions.kimpanel"

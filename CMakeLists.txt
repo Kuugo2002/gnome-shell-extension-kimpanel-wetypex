@@ -15,7 +15,7 @@ endif (NOT UNZIP)
 
 add_subdirectory(po)
 
-set(uuid "kimpanel@kde.org")
+set(uuid "kimpanel-wetypex@kuugo2002.github.io")
 set(datadir "${CMAKE_INSTALL_PREFIX}/share")
 set(topextensiondir "${datadir}/gnome-shell/extensions")
 set(extensiondir "${topextensiondir}/${uuid}")

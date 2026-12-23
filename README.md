@@ -1,4 +1,4 @@
-# Kimpanel for GNOME Shell · WeTypeX 皮肤适配
+# WeTypeX Input Method Panel
 
 为 GNOME Shell 提供基于 KDE Kimpanel 协议的输入法面板，并适配 [fcitx5-wetypex](https://github.com/panxuc/fcitx5-wetypex) 的候选框皮肤。
 
@@ -18,22 +18,28 @@
 - 需要已安装并正常工作的输入法框架，以及 Kimpanel 协议支持。
 - 本项目不是输入法引擎，不包含 WeTypeX 输入核心、词库或账户功能。
 
-扩展 UUID 沿用 `kimpanel@kde.org`。如果已安装上游同名扩展，安装此版本会替换它。
+本扩展使用独立 UUID `kimpanel-wetypex@kuugo2002.github.io`，上游 Input Method Panel 的更新不会覆盖它。两者共用输入法面板服务和设置路径，请勿同时启用。
 
 ## 安装
 
-### 从扩展包安装
-
-如果已有构建好的 `kimpanel@kde.org.zip`，在终端运行（替换为实际文件路径）：
+如果之前安装了上游扩展或使用旧 UUID 的本项目版本，请先禁用旧版，再安装新版。已有设置会保留。
 
 ```bash
-gnome-extensions install --force /path/to/kimpanel@kde.org.zip
+gnome-extensions disable kimpanel@kde.org
+```
+
+### 从扩展包安装
+
+如果已有构建好的 `kimpanel-wetypex@kuugo2002.github.io.zip`，在终端运行（替换为实际文件路径）：
+
+```bash
+gnome-extensions install --force /path/to/kimpanel-wetypex@kuugo2002.github.io.zip
 ```
 
 注销并重新登录后，启用扩展：
 
 ```bash
-gnome-extensions enable kimpanel@kde.org
+gnome-extensions enable kimpanel-wetypex@kuugo2002.github.io
 ```
 
 ### 从源码构建
@@ -43,7 +49,7 @@ gnome-extensions enable kimpanel@kde.org
 ```bash
 cmake -S . -B build -G "Unix Makefiles"
 cmake --build build --target build-zip
-gnome-extensions install --force "build/kimpanel@kde.org.zip"
+gnome-extensions install --force "build/kimpanel-wetypex@kuugo2002.github.io.zip"
 ```
 
 随后注销并重新登录，再运行上述启用命令。构建产物位于 `build/`，无需上传到源码仓库。
@@ -53,7 +59,7 @@ gnome-extensions install --force "build/kimpanel@kde.org.zip"
 打开扩展首选项：
 
 ```bash
-gnome-extensions prefs kimpanel@kde.org
+gnome-extensions prefs kimpanel-wetypex@kuugo2002.github.io
 ```
 
 在“皮肤”中选择跟随系统、浅色、深色、GNOME 原生样式或自定义 Fcitx 皮肤。字体和纵向候选列表也可在这里调整。
